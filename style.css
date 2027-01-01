@@ -6,6 +6,7 @@
 
 body {
     height: 100vh;
+    font-family: 'Roboto', sans-serif;
 }
 
 .container {
@@ -47,6 +48,7 @@ body {
     display: grid;
     grid-template-columns: 2fr 1fr;
     align-items: center;
+    gap: 20px;
 }
 
 .bottom-header {
@@ -74,7 +76,7 @@ body {
 .user-info {
     display: grid;
     grid-template-columns: auto auto 1fr;
-    gap: 15px;
+    gap: 10px;
     align-items: center;
     justify-content: end;
 }
@@ -140,7 +142,24 @@ body {
     border-radius: 10px;
     border-left: 8px solid #f0b429;
     box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+    display: grid;
+    grid-template-rows: auto auto 1fr auto;
+
 }
+
+.card-icons {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    gap: 10px;
+    justify-content: end;
+    align-self: end;
+}
+
+.card-icons .material-icons {
+    font-size: 20px;
+    color: #333;
+}
+
 
 .card h3 {
     font-size: 18px;
@@ -193,4 +212,70 @@ body {
 
 .trend-card span {
     font-size: 24px;
+}
+
+.material-icons {
+    font-size: 24px;
+    color: #333;
+}
+
+.welcome .material-icons,
+.avatar-big .material-icons {
+    font-size: 48px;
+}
+
+.avatar-small .material-icons {
+    font-size: 32px;
+}
+
+.sidebar li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+
+.sidebar .material-icons {
+    color: white;
+}
+
+.user-info .material-icons {
+    font-size: 24px;
+}
+
+.avatar-trend {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.avatar-small {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.avatar-big {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.logo {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 10px;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo .material-icons {
+    font-size: 32px;
+    color: white;
 }

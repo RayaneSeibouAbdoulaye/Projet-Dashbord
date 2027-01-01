@@ -3,45 +3,77 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
         <title>Admin Dashboard</title>
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
         <div class="container">
             <aside class="sidebar">
-                <div class="logo">Dashboard</div>
+                <div class="logo">
+                    <span class="material-icons">dashboard</span>
+                    Dashboard
+                </div>
                 <nav class="menu">
                     <ul>
-                        <li>Home</li>
-                        <li>Profile</li>
-                        <li>Message</li>
-                        <li>History</li>
-                        <li>Task</li>
-                        <li>Communities</li>
+                        <li>
+                            <span class="material-icons">home</span>
+                            Home
+                        </li>
+                        <li>
+                            <span class="material-icons">account_box</span>
+                            Profile
+                        </li>
+                        <li>
+                            <span class="material-icons">message</span>
+                            Messages
+                        </li>
+                        <li>
+                            <span class="material-icons">history</span>
+                            History
+                        </li>
+                        <li>
+                            <span class="material-icons">task</span>
+                            Tasks
+                        </li>
+                        <li>
+                            <span class="material-icons">groups</span>
+                            Communities
+                        </li>
                     </ul>
                 </nav>
                 <nav class="menu-bottom">
                     <ul>
-                        <li>Settings</li>
-                        <li>Support</li>
-                        <li>Privacy</li>
+                        <li>
+                            <span class="material-icons">settings</span>
+                            Settings
+                        </li>
+                        <li>
+                            <span class="material-icons">help</span>
+                            Support
+                        </li>
+                        <li>
+                            <span class="material-icons">verified_user</span>
+                            Privacy
+                        </li>
                     </ul>
                 </nav>
             </aside>
             <header class="header">
                 <div class="top-header">
                     <div class="search">
-                        <span>🔍</span>
+                        <span class="material-icons">search</span>
                         <input type="text">
                     </div>
                     <div class="user-info">
-                        <span>🔔</span>
-                        <span class="avatar.small">👤</span>
+                        <span class="material-icons">notifications</span>
+                        <img src="https://i.pravatar.cc/32?img=2" alt="avatar" class="avatar-small">
                         <span>Morgan Oakley</span>
                     </div>
                     <div class="bottom-header">
                         <div class="welcome">
-                            <span class="avatar-big">👤</span>
+                            <img src="https://i.pravatar.cc/48?img=2" alt="avatar" class="avatar-big">
                             <div>
                                 <p>Hi there,</p>
                                 <h3>Morgan Oakley (@morgan)</h3>
@@ -62,26 +94,56 @@
                         <div class="card">
                             <h3>Super Cool Project</h3>
                             <p>Sed tempus ut lacus ut scelerisque.</p>
+                            <div class="card-icons">
+                                <span class="material-icons">star_border</span>
+                                <span class="material-icons">visibility</span>
+                                <span class="material-icons">share</span>
+                            </div>
                         </div>
                         <div class="card">
                             <h3>Less Cool Project</h3>
                             <p>Nullam condimentum ipsum ut lectus.</p>
+                            <div class="card-icons">
+                                <span class="material-icons">star_border</span>
+                                <span class="material-icons">visibility</span>
+                                <span class="material-icons">share</span>
+                            </div>
                         </div>
                         <div class="card">
                             <h3>Impossible App</h3>
                             <p>In hac habitasse platea dictumst.</p>
+                            <div class="card-icons">
+                                <span class="material-icons">star_border</span>
+                                <span class="material-icons">visibility</span>
+                                <span class="material-icons">share</span>
+                            </div>
                         </div>
                         <div class="card">
                             <h3>Easy Peasy App</h3>
                             <p>Etiam cursus eros ac efficitur fringilla.</p>
+                            <div class="card-icons">
+                                <span class="material-icons">star_border</span>
+                                <span class="material-icons">visibility</span>
+                                <span class="material-icons">share</span>
+                            </div>
                         </div>
                         <div class="card">
                             <h3>Ad Blocker</h3>
                             <p>Quisque eget rutrum nisl.</p>
+                            <div class="card-icons">
+                                <span class="material-icons">star_border</span>
+                                <span class="material-icons">visibility</span>
+                                <span class="material-icons">share</span>
+                            </div>
                         </div>
                         <div class="card">
                             <h3>Money Maker</h3>
                             <p>Praesent convallis, libero quis congue.</p>
+                            <div class="card-icons">
+                                <span class="material-icons">star_border</span>
+                                <span class="material-icons">visibility</span>
+                                <span class="material-icons">share</span>
+                            </div>
                         </div>
                     </div>
                 </section>
@@ -104,28 +166,28 @@
                     <section class="trending">
                         <h2>Trending</h2>
                         <div class="trend-card">
-                            <span>🐕</span>
+                            <img src="https://i.pravatar.cc/40?img=1" alt="avatar" class="avatar-trend">
                             <div>
                                 <h4>@tegan</h4>
                                 <p>World Peace Builder</p>
                             </div>
                         </div>
                         <div class="trend-card">
-                            <span>👤</span>
+                            <img src="https://i.pravatar.cc/40?img=2" alt="avatar" class="avatar-trend">
                             <div>
                                 <h4>@morgan</h4>
                                 <p>Super Cool Project</p>
                             </div>
                         </div>
                         <div class="trend-card">
-                            <span>👤</span>
+                            <img src="https://i.pravatar.cc/40?img=3" alt="avatar" class="avatar-trend">
                             <div>
                                 <h4>@kendall</h4>
                                 <p>Life Changing App</p>
                             </div>
                         </div>
                         <div class="trend-card">
-                            <span>👤</span>
+                            <img src="https://i.pravatar.cc/40?img=4" alt="avatar" class="avatar-trend">
                             <div>
                                 <h4>@alex</h4>
                                 <p>No Traffic Maker</p>
